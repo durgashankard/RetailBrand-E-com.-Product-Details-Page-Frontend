@@ -1,26 +1,28 @@
-# 🛍️ RetailBrand – E-commerce Frontend
+# 🛍️ RetailBrand – Product Details Page
 
-A modern and responsive **E-commerce frontend website** built using **HTML, CSS, and Bootstrap**.
-This project showcases a clean UI design with product listings, carousel banners, and responsive layout.
+A modern and responsive **E-commerce Product Details Page UI** built using **HTML, CSS, and Bootstrap**.
+This project focuses on showcasing a single product with detailed information, images, and user interaction UI.
 
 ---
 
 ## 🚀 Live Demo
 
-👉 (Add your GitHub Pages link here after deployment)
+👉 (Add your GitHub Pages link here)
 
 ---
 
 ## 📌 Features
 
-* ✅ Responsive design (Mobile + Tablet + Desktop)
-* ✅ Modern UI with Bootstrap 5
-* ✅ Product listing cards (16 items)
-* ✅ Carousel banner section
-* ✅ Navigation bar with search bar
-* ✅ Shopping cart & user icons
-* ✅ Pagination system
-* ✅ Footer with contact & social links
+* ✅ Responsive layout (Mobile + Tablet + Desktop)
+* ✅ Product image gallery with preview thumbnails
+* ✅ Product details (price, discount, description)
+* ✅ Ratings & reviews section
+* ✅ Color selection UI
+* ✅ Size & quantity selector
+* ✅ Add to Cart & Wishlist buttons
+* ✅ Tabs (Description, Specifications, Reviews)
+* ✅ Related products section
+* ✅ Clean footer with contact info
 
 ---
 
@@ -35,13 +37,12 @@ This project showcases a clean UI design with product listings, carousel banners
 
 ## 📂 Project Structure
 
-```
-RetailBrand-E-commerce-Frontend/
+```bash
+RetailBrand-E-com-Product-Details-Page-Frontend/
 │
 ├── index.html
 ├── public/
 │   └── images/
-├── package.json
 └── README.md
 ```
 
@@ -52,51 +53,59 @@ RetailBrand-E-commerce-Frontend/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/durgashankard/RetailBrand-E-commerce-Frontend.git
+git clone https://github.com/durgashankard/RetailBrand-E-com.-Product-Details-Page-Frontend.git
 ```
 
-2. Open project folder:
+2. Open the folder:
 
 ```bash
-cd RetailBrand-E-commerce-Frontend
+cd RetailBrand-E-com.-Product-Details-Page-Frontend
 ```
 
 3. Run the project:
 
-* Simply open `index.html` in your browser
+* Open `index.html` in your browser
 
 ---
 
 ## 🌐 Deployment (GitHub Pages)
 
-1. Go to your repository on GitHub
+1. Go to your repo on GitHub
 2. Click **Settings → Pages**
 3. Select:
 
    * Branch: `main`
-   * Folder: `/root`
-4. Save and get your live link 🚀
+   * Folder: `/ (root)`
+4. Save → Your site will be live 🚀
 
 ---
 
 ## 📸 Screenshots
 
-(Add screenshots here later for better presentation)
+<img width="1916" height="906" alt="image" src="https://github.com/user-attachments/assets/bfc87b65-555f-4d7d-a7c6-a52517c8b6a2" />
+
+<img width="1918" height="907" alt="image" src="https://github.com/user-attachments/assets/05a9a874-3f61-4eb2-8e55-bf581a358731" />
+
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/13d4fc89-3b4c-4c39-aa8f-5774d9e53abe" />
+
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/9e8dbcff-0c0e-44d5-883a-ebf8932972f8" />
+
+
 
 ---
 
 ## ✨ Future Improvements
 
-* Add backend (Node.js / Express)
-* Add authentication (Login/Register)
-* Add cart functionality with database
-* Payment integration
+* Add dynamic product data (API integration)
+* Add shopping cart functionality
+* Add login & authentication
+* Convert into React / MERN stack
 
 ---
 
 ## 👨‍💻 Author
 
-**Durgesh Dangi**
+**Durgashankar Dangi**
 
 * GitHub: https://github.com/durgashankard
 
@@ -104,4 +113,4 @@ cd RetailBrand-E-commerce-Frontend
 
 ## 📄 License
 
-This project is for learning purposes.
+This project is for educational purposes only.
