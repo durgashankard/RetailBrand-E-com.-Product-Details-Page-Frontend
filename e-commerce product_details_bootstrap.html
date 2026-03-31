@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <!-- <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script> -->
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        input {
+            border: none;
+            width: 457.8px;
+            border-radius: 10px;
+            outline: none;
+
+        }
+
+        .input-group {
+            /* border: 1px solid gray; */
+            width: 500px;
+            border-radius: 10px;
+        }
+
+        .bi-search {
+            color: rgb(159, 5, 5);
+            background-color: #fff;
+        }
+
+        .bi-cart3 {
+            color: aliceblue;
+        }
+
+        header {
+            height: 60px;
+            align-items: center;
+        }
+
+        .stock {
+            font-size: 13px;
+        }
+
+        .color-circle-1 {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            border: 1px solid blue;
+            background-color: black;
+        }
+
+        .color-circle-2 {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            border: 1px solid black;
+            background-color: gray;
+        }
+
+        .color-circle-3 {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            border: 1px solid green;
+            background-color: lightskyblue;
+        }
+
+        .color-circle-4 {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            border: 1px solid yellow;
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <header
+        class="container-fluid p-3 d-flex justify-content-between align-items-center bg-light text-dark position-sticky top-0 z-1">
+        <div class="navbar">
+            <span class="bg-primary text-dark rounded rounded-2 p-1">
+                <span class="bi bi-handbag-fill"></span>
+            </span>
+            <span class="navbar-brand text-dark ms-2 fw-bold">RetailBrand</span>
+        </div>
+        <div class="input-group">
+            <button class="btn bi bi-search"></button>
+            <input type="text" name="" id="" placeholder="Search for products,brands and more...">
+
+        </div>
+        <div class="">
+            <ul class="list-unstyled d-flex">
+                <li class="mx-3">Home</li>
+                <li class="mx-3">Shop</li>
+                <li class="mx-3">About</li>
+                <li class="mx-3">Contact</li>
+            </ul>
+        </div>
+        <div>
+            <span>
+                <span class="ms-4 text-dark">|</span>
+            </span>
+            <button class="btn bi bi-cart3 text-dark position-relative"> <span
+                    class="badge position-absolute rounded rounded-circle bg-secondary">2</span></button>
+
+            <button class="btn text-dark ms-3"><span class="bi bi-heart-fill"></span></button>
+            <button class="btn rounded rounded-circle btn-info mx-3"> <span class="bi bi-person-fill"></span></button>
+        </div>
+    </header>
+
+    <section class="p-4">
+
+        <div class="mt-4">
+
+            <ul style="--bs-breadcrumb-divider:' > '" class="breadcrumb">
+
+                <li class="breadcrumb-item">Home</li>
+
+                <li class="breadcrumb-item">Electronics</li>
+
+                <li class="breadcrumb-item">Premium Wireless Headphones</li>
+
+            </ul>
+
+        </div>
+
+        <div class="mt-4 row g-5">
+
+            <div class="col-6">
+
+                <img src="./public/images/product-image-1.png" class="w-100 rounded rounded-4" height="600">
+
+                <div class="mt-2 d-flex justify-content-start align-items-center ">
+                    <img src="./public/images/product-image-2.png" alt=""
+                        class="w-25 border border-primary rounded rounded-2">
+                    <img src="./public/images/product-image-3.png" alt=""
+                        class="w-25 border border-primary rounded rounded-2 mx-2">
+                    <img src="./public/images/product-image-4.png" alt=""
+                        class="w-25 border border-primary rounded rounded-2">
+                    <img src="./public/images/product-image-5.png" alt=""
+                        class="w-25 border border-primary rounded rounded-2 mx-2">
+                </div>
+
+            </div>
+
+            <div class="col-6">
+
+                <div class=" p-2 mt-2">
+                    NEW ARRIVAL -->
+                </div>
+
+                <div class="d-flex justify-content-start align-items-center">
+                    <button class="btn btn-info px-4 stock">IN STOCK</button>
+                    <div class="ms-3">
+                        <ul class="d-flex list-unstyled">
+                            <li><span class="bi bi-star-fill text-warning"></span></li>
+                            <li><span class="bi bi-star-fill text-warning"></span></li>
+                            <li><span class="bi bi-star-fill text-warning"></span></li>
+                            <li><span class="bi bi-star-fill text-warning"></span></li>
+                            <li><span class="bi bi-star-half text-warning"></span></li>
+                            <li><span class="text-secondary ms-2"> (128 Reviews) </span></li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="h1">
+                    Elite Pro Wireless Noise-Cancelling Headphones
+                </div>
+
+                <div class="h1">
+                    $299.00
+                    <span class="ms-2 text-info fs-5 text-decoration-line-through">$349.99</span>
+                    <span class="ms-2 text-success fs-5">Save 15%</span>
+                </div>
+
+                <div class="mt-4 fs-5 text-secondary">
+                    <p>Experience world-class noise cancellation and exceptional sound quality with our latest wireless
+                        headphones. Designed
+                        for maximum comfort during long listening sessions with up to 40 hours of battery life.</p>
+                </div>
+
+                <div>
+                    <p class="fs-5 fw-bold">Color</p>
+                    <span class="color-circle-1 ms-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                    <span class="color-circle-2 ms-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                    <span class="color-circle-3 ms-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                    <span class="color-circle-4 ms-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                </div>
+
+                <div class="sizeQuantity mt-4 d-flex justify-content-start">
+                    <div>
+                        <p class="fs-5 fw-bold">Size</p>
+                        <select name="" id="" class="w-100 p-2 rounded">
+                            <option value="">Standard Size </option>
+                            <option value="">Standard Fit (Included) </option>
+                            <option value="">Large Comform Form</option>
+                        </select>
+                    </div>
+
+                    <div class="ms-4">
+                        <p class="fs-5 fw-bold">Quantity</p>
+                        <div class="border border-1">
+                            <button class="btn btn-light px-5">-</button>
+                            <button class="btn btn-light px-4">1</button>
+                            <button class="btn btn-light px-5">+</button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center mt-4 ms-2">
+                    <button class="btn btn-primary w-75 rounded rounded-2 fw-bold p-3"> <span class="bi bi-cart2"> Add
+                            to Cart </span> </button>
+
+                    <button class="btn btn-info border rounded rounded-3 fw-bold ms-3 p-3"> <span
+                            class="bi bi-heart-fill">
+                        </span>
+                    </button>
+                </div>
+                <br>
+                <hr>
+
+                <div class="p-4 d-flex justify-content-around">
+                    <div>
+                        <span class="bi bi-truck text-primary fs-4"></span> <span class="text-secondary">&nbsp; Free
+                            Delivery</span>
+                    </div>
+                    <div>
+                        <span class="bi bi-patch-check text-primary fs-4"></span> <span class="text-secondary">&nbsp; 2
+                            - Year Warranty</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- <hr> -->
+    <main class="p-4">
+        <ul class="nav nav-tabs w-100">
+            <li class="nav-item">
+                <a href="#description" class="nav-link active" data-bs-toggle="tab"> Description </a>
+            </li>
+            <li class="nav-item">
+                <a href="#specifications" class="nav-link" data-bs-toggle="tab"> Specifications </a>
+            </li>
+            <li class="nav-item">
+                <a href="#reviews" class="nav-link" data-bs-toggle="tab"> Reviews (128) </a>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+            <div class="tab-pane active" id="description">
+                <div class="h3 mt-3 p-2 fw-bold">
+                    Unmatched Sound Performance
+                </div>
+                <div class="text-secondary fs-4 p-2">
+                    <p>Our premium wireless headphones redefine the audio experience. Featuring custom-designed 40mm
+                        drivers and advanced
+                        active noise cancellation (ANC), every note is crystal clear while unwanted ambient sound is
+                        effectively blocked.
+                        Whether you're on a noisy plane or in a quiet office, the sound adapts to your environment.</p>
+                </div>
+                <div class="row p-4">
+                    <div class="col">
+                        <p> <span class="bi bi-check-circle-fill text-primary">&nbsp;</span> Advanced Digital ANC with
+                            Ambient mode</p>
+                        <p> <span class="bi bi-check-circle-fill text-primary">&nbsp;</span> Beamforming microphones for
+                            clear calls</p>
+                    </div>
+
+                    <div class="col">
+                        <p> <span class="bi bi-check-circle-fill text-primary">&nbsp;</span> High-resolution audio via
+                            LDAC and aptX</p>
+                        <p> <span class="bi bi-check-circle-fill text-primary">&nbsp;</span> Multipoint connection for
+                            two devices</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="tab-pane" id="specifications">
+                <ul class="list-unstyled mt-3">
+                    <li><strong>Driver Size:</strong> 40mm Dynamic Drivers</li>
+                    <li><strong>Noise Cancellation:</strong> Active Noise Cancellation (ANC)</li>
+                    <li><strong>Battery Life:</strong> Up to 40 Hours Playback</li>
+                    <li><strong>Charging Time:</strong> 2 Hours Full Charge</li>
+                    <li><strong>Fast Charging:</strong> 10 min = 4 Hours Playback</li>
+                    <li><strong>Bluetooth Version:</strong> 5.3</li>
+                    <li><strong>Connectivity:</strong> Wireless & AUX</li>
+                    <li><strong>Microphone:</strong> Yes (Beamforming)</li>
+                    <li><strong>Weight:</strong> 250g</li>
+                    <li><strong>Color:</strong> Matte Black</li>
+                    <li><strong>Warranty:</strong> 1 Year</li>
+                </ul>
+
+            </div>
+
+            <div class="tab-pane mt-3" id="reviews">
+                <p class="fw-bold">Average Rating: ⭐⭐⭐⭐☆ (4.5 / 5 based on 128 reviews)</p>
+
+                <div class="mb-3">
+                    <h6>⭐⭐⭐⭐⭐ Rahul Sharma</h6>
+                    <p>Excellent sound quality and deep bass. Noise cancellation works perfectly during travel. Totally
+                        worth the price!
+                    </p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>⭐⭐⭐⭐ Priya Verma</h6>
+                    <p>Very comfortable for long use. Battery backup is amazing. Just wish the case was included.</p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>⭐⭐⭐⭐⭐ Aman Gupta</h6>
+                    <p>Premium build quality. Clear calls and smooth Bluetooth connectivity. Highly recommended!</p>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <div class="container my-5">
+
+        <!-- Heading -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Customers also viewed</h3>
+            <a href="#" class="text-primary fw-semibold">View all</a>
+        </div>
+
+        <!-- Cards Row -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                <div class="product-card">
+                    <img src="./public/images/product-image-6.png" class="img-fluid rounded-4" alt="">
+                    <h6 class="mt-3 fw-semibold">Ultra-Portable Wireless Earbuds</h6>
+                    <p class="fw-bold mb-1">$149.00</p>
+                    <span class="text-warning bi bi-star-fill"> <span class="text-secondary">4.5</span></span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                <div class="product-card">
+                    <img src="./public/images/product-image-7.png" class="img-fluid rounded-4" alt="">
+                    <h6 class="mt-3 fw-semibold">Professional Studio Monitors</h6>
+                    <p class="fw-bold mb-1">$199.00</p>
+                    <span class="text-warning bi bi-star-fill"> <span class="text-secondary">4.8</span></span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                <div class="product-card">
+                    <img src="./public/images/product-image-8.png" class="img-fluid rounded-4" alt="">
+                    <h6 class="mt-3 fw-semibold">Waterproof Travel Speaker</h6>
+                    <p class="fw-bold mb-1">$89.00</p>
+                    <span class="text-warning bi bi-star-fill"> <span class="text-secondary">4.2</span></span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                <div class="product-card">
+                    <img src="./public/images/product-image-9.png" class="img-fluid rounded-4" alt="">
+                    <h6 class="mt-3 fw-semibold">Premium Hard-Shell Carrying Case</h6>
+                    <p class="fw-bold mb-1">$35.00</p>
+                    <span class="text-warning bi bi-star-fill"> <span class="text-secondary">4.9</span></span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <footer class="p-5 bg-dark text-white">
+        <div class="row">
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-3 p-2">
+                <div class="d-flex justify-content-start align-items-center ">
+                    <span class="p-1 bg-primary h-25 rounded rounded-3">
+                        <span class="bi bi-handbag-fill"></span>
+                    </span>
+                    <span class="navbar fw-bold">
+                        <span class="navbar-brand text-white">&nbsp; RetailBrand</span>
+                    </span>
+                </div>
+                <div>
+                    <p class="text-info">
+                        Premium Retail destination for Quality <br>
+                        lifestyle products. cuurated with care for <br>
+                        Your modern everyday needs.
+                    </p>
+                </div>
+                <div class="d-flex justify-content-start align-items-center">
+                    <button class="btn text-white me-2">
+                        <span class="bi bi-voicemail"></span>
+                    </button>
+
+                    <button class="btn text-white me-2">
+                        <span class="bi bi-linkedin"></span>
+                    </button>
+
+                    <button class="btn text-white me-2">
+                        <span class="bi bi-whatsapp"></span>
+                    </button>
+
+                    <button class="btn text-white me-2">
+                        <span class="bi bi-facebook"></span>
+                    </button>
+
+                    <button class="btn text-white me-2">
+                        <span class="bi bi-twitter-x"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-3 p-2">
+                <div class="fs-5 fw-bold text-white">
+                    Our Services
+                </div>
+                <div class="text-secondary mt-2">
+                    <p>Shipping Information <br>
+                        Return Policy <br>
+                        Order Tracking <br>
+                        WholeSale Program </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-3 p-2">
+                <div class="fs-5 fw-bold text-white">
+                    Quick Links
+                </div>
+                <div class="text-secondary mt-2">
+                    <p>Customer Support <br>
+                        Store Locatore <br>
+                        Privacy Policy <br>
+                        Terms Of Service </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-3 p-2">
+                <div class="fs-5 fw-bold text-white">
+                    Contact Us
+                </div>
+                <div class="text-secondary mt-2">
+                    <p>
+                        <span>
+                            <span class="bi bi-geo-alt-fill text-primary"></span> 123 Market Street, Suite 456 <br>
+                            San Francisco, CA 94103
+                        </span>
+                    </p>
+
+                    <p>
+                        <span>
+                            <span class="bi bi-telephone-fill text-primary"></span>
+                            +(800) 123-4567
+                        </span>
+                    </p>
+
+                    <p>
+                        <span>
+                            <span class="bi bi-envelope text-primary"></span>
+                            support@retailbrand.com
+                        </span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+        <p class="text-center mt-4 text-secondary">&copy; 2026 RetailBrand Inc. All rights reserved. built with modern
+            Retail standards. </p>
+    </footer>
+
+</body>
+
+</html>
