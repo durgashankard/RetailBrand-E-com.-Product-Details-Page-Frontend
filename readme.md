@@ -7,7 +7,7 @@ This project focuses on showcasing a single product with detailed information, i
 
 ## 🚀 Live Demo
 
-👉 (Add your GitHub Pages link here)
+👉 https://durgashankard.github.io/RetailBrand-E-com.-Product-Details-Page-Frontend/
 
 ---
 
