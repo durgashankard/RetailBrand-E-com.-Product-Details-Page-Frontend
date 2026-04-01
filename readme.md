@@ -46,37 +46,7 @@ RetailBrand-E-com-Product-Details-Page-Frontend/
 └── README.md
 ```
 
----
 
-## ⚙️ Setup & Usage
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/durgashankard/RetailBrand-E-com.-Product-Details-Page-Frontend.git
-```
-
-2. Open the folder:
-
-```bash
-cd RetailBrand-E-com.-Product-Details-Page-Frontend
-```
-
-3. Run the project:
-
-* Open `index.html` in your browser
-
----
-
-## 🌐 Deployment (GitHub Pages)
-
-1. Go to your repo on GitHub
-2. Click **Settings → Pages**
-3. Select:
-
-   * Branch: `main`
-   * Folder: `/ (root)`
-4. Save → Your site will be live 🚀
 
 ---
 
